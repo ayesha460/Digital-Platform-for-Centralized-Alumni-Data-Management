@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Alumni Management System | K.R. Mangalam University</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+    
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <h1>K.R. Mangalam University | Alumni Portal</h1>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="directory.html">Alumni Directory</a>
+            <a href="#">Jobs & Internships</a>
+            <a href="#">Events</a>
+            <a href="#">Mentorship</a>
+            <a href="#" class="login-btn">Login</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Connecting Alumni, Students & University</h2>
+            <p>
+                The Alumni Management System of K.R. Mangalam University helps alumni stay connected,
+                support students, share opportunities, and actively participate in university growth.
+            </p>
+            <button>Join Alumni Network</button>
+        </div>
+
+        <div class="hero-img">
+            <img src="images/campus.jpg" alt="K.R. Mangalam University Campus">
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section">
+        <h3 class="section-title">Proposed System Features</h3>
+
+        <div class="features">
+
+            <div class="card">
+                <h4>Enhanced Alumni Profiles</h4>
+                <p>Professional details, resume links, LinkedIn, GitHub, and company info.</p>
+            </div>
+
+            <div class="card">
+                <h4>Advanced Alumni Directory</h4>
+                <p>Search alumni by name, batch, and course.</p>
+            </div>
+
+            <div class="card">
+                <h4>Job & Internship Board</h4>
+                <p>Alumni can post job and internship opportunities for students.</p>
+            </div>
+
+            <div class="card">
+                <h4>Mentorship System</h4>
+                <p>Mentor–mentee interaction for career guidance.</p>
+            </div>
+
+            <div class="card">
+                <h4>Event Management</h4>
+                <p>Interactive alumni events with RSVP tracking.</p>
+            </div>
+
+            <div class="card">
+                <h4>Donation & Fundraising</h4>
+                <p>Support scholarships and university initiatives.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SEARCH SECTION -->
+    <section class="section">
+        <h3 class="section-title">Search Alumni Directory</h3>
+
+        <div class="search-box">
+            <input type="text" placeholder="Alumni Name">
+
+            <select>
+                <option>Batch</option>
+                <option>2019</option>
+                <option>2020</option>
+                <option>2021</option>
+                <option>2022</option>
+            </select>
+
+            <select>
+                <option>Course</option>
+                <option>B.Tech</option>
+                <option>MBA</option>
+                <option>BCA</option>
+                <option>MCA</option>
+            </select>
+
+            <button>Search</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 K.R. Mangalam University | Alumni Management System</p>
+    </footer>
+    <!-- LOGIN MODAL -->
+<div class="login-modal" id="loginModal">
+    <div class="login-box">
+        <span class="close-btn" id="closeLogin">&times;</span>
+        <h2>Alumni Login</h2>
+
+        <input type="email" id="loginEmail" placeholder="Enter Email">
+        <input type="password" id="loginPassword" placeholder="Enter Password">
+
+        <button id="loginSubmit">Login</button>
+        <p id="loginMessage"></p>
+    </div>
+</div>
+<!-- REGISTRATION MODAL -->
+<div class="register-modal" id="registerModal">
+    <div class="register-box">
+        <span class="close-register" id="closeRegister">&times;</span>
+        <h2>Alumni Registration</h2>
+
+        <input type="text" id="regName" placeholder="Full Name">
+        <input type="email" id="regEmail" placeholder="Email">
+        <input type="text" id="regBatch" placeholder="Batch (e.g., 2020)">
+        <input type="text" id="regCourse" placeholder="Course">
+        <input type="password" id="regPassword" placeholder="Create Password">
+
+        <button id="registerSubmit">Register</button>
+        <p id="registerMessage"></p>
+    </div>
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
